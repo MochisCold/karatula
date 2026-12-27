@@ -1,41 +1,42 @@
-# ⚡ Amplifier
+# Karatula
 
-A free, rock-themed portfolio template in plain HTML and CSS. Nothing to install, and it works offline.
+A free portfolio template inspired by hand-painted jeepney signs. It's plain HTML and CSS with one small script, and nothing to install.
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-![MIT license](https://img.shields.io/badge/license-MIT-f59e0b?style=for-the-badge)
+**[Try the live demo](https://mochiscold.github.io/karatula/)**
 
-**[See the live demo](https://mochiscold.github.io/amplifier/)**
-
-![Preview of the Amplifier template](docs/preview.png)
+![The top of the page, drawn as the front of a jeepney](docs/preview.png)
 
 ## Use it
 
-1. Download this project and open `index.html` in your browser.
-2. In a text editor, replace `Your Name`, `you@example.com` and `your-username`.
-3. Fill in your projects and skills. To add a project, copy a whole project block.
-4. To change the colors, edit the two values at the top of `styles.css`:
+1. Download the project and open `index.html` in your browser.
+2. Replace the sample name, introduction, projects, skills and email address. Jhaz Catacutan and the projects are made up.
+3. To change a sign, edit the words inside its `<text>` tags. Each row stretches to fit the board, the way sign painters do it.
+4. To change the colors, edit the list at the top of `styles.css`.
 
-```css
-:root {
-  --accent: #f59e0b;
-  --accent-2: #ef4444;
-}
-```
+## Things to play with
 
-## Put it online for free
+- Tap a headlight to switch between day and night.
+- Tap the grille to honk.
+- Tap the bumper to change the slogan. The list is in `script.js`.
+- Brush past a project sign to make it swing.
+- Press **Para po!** to flag down the next jeepney.
 
-Upload the files to a public GitHub repo, then go to **Settings > Pages**, choose your main branch and save.
+The page still works without `script.js`, and it respects the reduced motion setting.
 
-## What you get
+## Put it online
 
-- Layouts for phones, tablets and desktops
-- A mobile menu that needs no JavaScript
-- Visible keyboard focus and reduced-motion support
+Upload the files to a public GitHub repo, open **Settings > Pages**, choose your main branch and save.
+
+## Where the design comes from
+
+The signs follow the rules of real jeepney signboards: a black board, heavy capitals, a different bright color for each row, and letters stretched to fill the width. The main reference was the work of Antonio Pinto Layaw, a sign painter in Quiapo, in [this 2018 feature by PURVEYR](https://purveyr.com/2018/04/18/antonio-pinto-layaw-a-jeepney-sign-painter/), with words and photos by John Michael Saavedra.
+
+No artwork or photos were copied. If you can, buy a sign from a local sign painter.
+
+## How it was made
+
+Designed and built with help from Claude, an AI assistant. Feedback and pull requests are welcome.
 
 ## License
 
-[MIT](LICENSE). Free for personal, school and commercial projects.
-
-If Amplifier helped you, a star helps other people find it.
+The template uses the [MIT license](LICENSE). The fonts (Bowlby One, Sansita Swashed and Overpass) use the SIL Open Font License. Their licenses are in the `fonts` folder.

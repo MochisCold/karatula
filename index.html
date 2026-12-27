@@ -1,150 +1,148 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your Name | Portfolio</title>
-    <meta name="description" content="Portfolio of Your Name: projects, skills and contact details.">
-    
-    <!-- All styling, including your colors, is in styles.css -->
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jhaz Catacutan, web developer</title>
+  <meta name="description" content="Portfolio of Jhaz Catacutan, a web developer from Cubao, Quezon City.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
-<body class="text-gray-300 antialiased selection:bg-amber-500 selection:text-black">
+<body>
 
-    <div class="fixed inset-0 pointer-events-none vinyl-grain z-50"></div>
+  <!-- The top of the page is the front of a jeepney -->
+  <header class="street">
+    <svg class="banderitas" aria-hidden="true"><defs><pattern id="flags" width="240" height="60" patternUnits="userSpaceOnUse"><path d="M0 5Q120 21 240 5" fill="none" stroke="#1b1b1b" stroke-width="2"/><path fill="#c9211e" d="M3 6h34l-17 38z"/><path fill="#fff" d="M43 11h34l-17 38z"/><path fill="#14409a" d="M83 14h34l-17 38z"/><path fill="#0b7a4b" d="M123 15h34l-17 38z"/><path fill="#ff4fb0" d="M163 14h34l-17 38z"/><path fill="#fff" d="M203 11h34l-17 38z"/></pattern></defs><rect width="100%" height="60" fill="url(#flags)"/></svg>
 
-    <!-- Navigation Bar -->
-    <nav class="fixed top-0 left-0 w-full z-50 bg-black/80 backdrop-blur-md border-b border-zinc-800 px-6 py-4">
-        <div class="max-w-7xl mx-auto flex justify-between items-center">
-            <a href="#" class="heading-rock text-xl text-white tracking-widest hover:text-amber-500 transition-colors">YOUR NAME</a>
-            <div class="hidden md:flex space-x-8 text-sm uppercase tracking-wider font-semibold">
-                <a href="#projects" class="hover:text-amber-500 transition-colors">Projects</a>
-                <a href="#skills" class="hover:text-amber-500 transition-colors">Skills</a>
-                <a href="#contact" class="hover:text-amber-500 transition-colors">Contact</a>
-            </div>
-            <details class="mobile-menu">
-                <summary class="mobile-menu__toggle">Menu</summary>
-                <div class="mobile-menu__panel">
-                    <a href="#projects">Projects</a>
-                    <a href="#skills">Skills</a>
-                    <a href="#contact">Contact</a>
-                    <a href="#contact">Hire Me</a>
-                </div>
-            </details>
-            <a href="#contact" class="hidden md:inline-block bg-amber-500 text-black px-5 py-2 font-bold uppercase text-xs tracking-wider hover:bg-white transition-all transform hover:-translate-y-0.5">Hire Me</a>
+    <div class="jeepney">
+      <h1 class="headboard">Jhaz Catacutan</h1>
+
+      <div class="windshield">
+        <div class="pane">
+          <p>I make web apps for the things my barkada won't stop talking about: P-pop gigs, teleseryes and who still owes who. I'm an IT student from Cubao, and I'm looking for an internship.</p>
+          <nav aria-label="Main">
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+          </nav>
+          <p class="hint">Tap a headlight for night driving, the grille to honk, or the bumper for a new slogan.</p>
         </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <header class="relative min-h-screen flex items-center justify-center pt-16 overflow-hidden">
-        <div class="absolute w-[500px] h-[500px] bg-amber-500/10 rounded-full blur-[120px] -top-20 -left-20"></div>
-        <div class="absolute w-[600px] h-[600px] bg-red-600/5 rounded-full blur-[150px] bottom-0 right-0"></div>
-
-        <div class="max-w-5xl mx-auto px-6 text-center z-10 relative">
-            <div class="inline-flex items-center space-x-2 border border-zinc-700 bg-zinc-900/60 px-3 py-1 rounded-full text-xs font-semibold tracking-widest text-amber-500 uppercase mb-8">
-                <span>⚡ Your role or course</span>
-            </div>
-            <h1 class="heading-rock text-4xl sm:text-6xl md:text-8xl font-black text-white leading-tight uppercase">
-                I Build Loud <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-amber-600 to-red-500">Websites</span>
-            </h1>
-            <p class="mt-8 text-zinc-400 max-w-2xl mx-auto text-base sm:text-lg font-light leading-relaxed">
-                Write one or two sentences here about who you are, what you make and what you are looking for.
-            </p>
-            <div class="mt-12 flex flex-col sm:flex-row justify-center items-center gap-4">
-                <a href="#projects" class="w-full sm:w-auto bg-white text-black font-bold uppercase tracking-wider text-sm px-8 py-4 hover:bg-amber-500 transition-all transform hover:-translate-y-1">See my projects</a>
-                <a href="#skills" class="w-full sm:w-auto border border-zinc-700 text-white font-bold uppercase tracking-wider text-sm px-8 py-4 hover:bg-zinc-800 transition-all">See my skills</a>
-            </div>
+        <div class="pane pane-signs">
+          <!-- To change a sign, edit the words. Each row stretches to fit by itself. -->
+          <svg class="board" viewBox="0 0 400 218">
+            <rect width="400" height="218" rx="3"/>
+            <text class="yellow" x="16" y="88" font-size="100" textLength="368" lengthAdjust="spacingAndGlyphs">WEB DEV</text>
+            <text class="white" x="16" y="136" font-size="49" textLength="368" lengthAdjust="spacingAndGlyphs">VIA CUBAO</text>
+            <text class="orange" x="16" y="204" font-size="76" textLength="368" lengthAdjust="spacingAndGlyphs">INTERNSHIP</text>
+          </svg>
         </div>
-    </header>
+      </div>
 
-    <!-- Projects -->
-    <section id="projects" class="py-24 bg-zinc-950 border-t border-zinc-900">
-        <div class="max-w-7xl mx-auto px-6">
-            <h2 class="heading-rock text-3xl md:text-5xl font-bold text-white uppercase mb-16">Projects</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <!-- Project 01: copy this whole block to add another project -->
-                <article class="group relative bg-zinc-900 border border-zinc-800 overflow-hidden p-8 flex flex-col justify-between min-h-[350px] transition-all hover:border-amber-500/30">
-                    <div>
-                        <div class="flex justify-between items-start">
-                            <span class="font-mono text-zinc-600 text-sm">TRACK 01</span>
-                            <span class="text-xs uppercase bg-zinc-800 text-zinc-400 px-2 py-1 tracking-wider font-mono">Web app</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-white mt-6 group-hover:text-amber-400 transition-colors">Project one</h3>
-                        <p class="text-zinc-400 font-light text-sm mt-4 leading-relaxed">
-                            Say what the project does, who it is for and which part you built.
-                        </p>
-                    </div>
-                    <div class="mt-8 flex justify-between items-center">
-                        <span class="text-xs font-mono text-zinc-500">HTML • CSS • JavaScript</span>
-                        <a href="https://github.com/your-username" class="text-sm font-bold text-amber-500">View code</a>
-                    </div>
-                </article>
-                <!-- Project 02: copy this whole block to add another project -->
-                <article class="group relative bg-zinc-900 border border-zinc-800 overflow-hidden p-8 flex flex-col justify-between min-h-[350px] transition-all hover:border-amber-500/30">
-                    <div>
-                        <div class="flex justify-between items-start">
-                            <span class="font-mono text-zinc-600 text-sm">TRACK 02</span>
-                            <span class="text-xs uppercase bg-zinc-800 text-zinc-400 px-2 py-1 tracking-wider font-mono">School project</span>
-                        </div>
-                        <h3 class="text-2xl font-bold text-white mt-6 group-hover:text-amber-400 transition-colors">Project two</h3>
-                        <p class="text-zinc-400 font-light text-sm mt-4 leading-relaxed">
-                            Say what the project does, who it is for and which part you built.
-                        </p>
-                    </div>
-                    <div class="mt-8 flex justify-between items-center">
-                        <span class="text-xs font-mono text-zinc-500">Python • SQLite</span>
-                        <a href="https://github.com/your-username" class="text-sm font-bold text-amber-500">View code</a>
-                    </div>
-                </article>
-            </div>
+      <div class="hood">
+        <button class="lamp" type="button" aria-label="Headlights" aria-pressed="false"></button>
+        <button class="grille" type="button" aria-label="Honk the horn"></button>
+        <button class="lamp" type="button" aria-label="Headlights" aria-pressed="false"></button>
+      </div>
+      <div class="bumper"><button class="plate" type="button" aria-live="polite">Huwag mo akong i-seen</button></div>
+    </div>
+  </header>
+
+  <svg class="trim" aria-hidden="true"><defs><pattern id="trim" width="96" height="48" patternUnits="userSpaceOnUse">
+      <rect width="96" height="48" fill="#c9211e"/>
+      <path fill="#ffc21a" d="M48 6 66 24 48 42 30 24z"/><path fill="#14409a" d="M48 14 58 24 48 34 38 24z"/>
+      <path fill="#fff" d="M0 24C6 8 18 8 26 24 18 40 6 40 0 24zM96 24C90 8 78 8 70 24 78 40 90 40 96 24z"/>
+      <path fill="#0b7a4b" d="M3 24c5-9 12-9 17 0-5 9-12 9-17 0zM93 24c-5-9-12-9-17 0 5 9 12 9 17 0z"/>
+      <path fill="#ffc21a" d="M0 0h96v3H0zM0 45h96v3H0z"/></pattern></defs><rect width="100%" height="48" fill="url(#trim)"/></svg>
+
+  <main>
+    <section id="projects">
+      <h2>Projects</h2>
+      <!-- To add a project, copy one whole <li class="route"> block -->
+      <ul class="routes">
+      <li class="route">
+        <a class="route-sign" href="https://github.com/your-username" aria-label="Pocket lightstick, view the code">
+          <svg class="board" viewBox="0 0 400 216">
+            <rect width="400" height="216" rx="3"/>
+            <text class="pink" x="16" y="80" font-size="89" textLength="368" lengthAdjust="spacingAndGlyphs">LIGHTSTICK</text>
+            <text class="white" x="16" y="128" font-size="49" textLength="368" lengthAdjust="spacingAndGlyphs">P-POP GIGS</text>
+            <text class="yellow" x="16" y="202" font-size="84" textLength="368" lengthAdjust="spacingAndGlyphs">ARANETA</text>
+          </svg>
+        </a>
+        <div>
+          <h3>Pocket lightstick</h3>
+          <p>Turns your phone into a lightstick, with a color for each member of the group. I built the color picker and the beat sync.</p>
+          <p class="made-with">Made with JavaScript and Web Audio</p>
+          <a href="https://github.com/your-username">View the code</a>
         </div>
+      </li>
+
+      <li class="route">
+        <a class="route-sign" href="https://github.com/your-username" aria-label="Sa nakaraan, view the code">
+          <svg class="board" viewBox="0 0 400 144">
+            <rect width="400" height="144" rx="3"/>
+            <text class="orange" x="16" y="74" font-size="81" textLength="368" lengthAdjust="spacingAndGlyphs">TELESERYE</text>
+            <text class="green" x="16" y="130" font-size="59" textLength="368" lengthAdjust="spacingAndGlyphs">SA NAKARAAN</text>
+          </svg>
+        </a>
+        <div>
+          <h3>Sa nakaraan</h3>
+          <p>Catches you up on the teleserye episodes you missed, with no spoilers past the one you choose. I designed the timeline and wrote the search.</p>
+          <p class="made-with">Made with PHP and MySQL</p>
+          <a href="https://github.com/your-username">View the code</a>
+        </div>
+      </li>
+
+      <li class="route">
+        <a class="route-sign" href="https://github.com/your-username" aria-label="Ambagan, view the code">
+          <svg class="board" viewBox="0 0 400 210">
+            <rect width="400" height="210" rx="3"/>
+            <text class="green" x="16" y="80" font-size="89" textLength="368" lengthAdjust="spacingAndGlyphs">AMBAGAN</text>
+            <text class="white" x="16" y="124" font-size="43" textLength="368" lengthAdjust="spacingAndGlyphs">VIA GROUP CHAT</text>
+            <text class="orange" x="16" y="196" font-size="81" textLength="368" lengthAdjust="spacingAndGlyphs">BARKADA</text>
+          </svg>
+        </a>
+        <div>
+          <h3>Ambagan</h3>
+          <p>Splits the samgyup bill and politely reminds whoever hasn't paid. I wrote the back end and the reminders.</p>
+          <p class="made-with">Made with Python and SQLite</p>
+          <a href="https://github.com/your-username">View the code</a>
+        </div>
+      </li>
+      </ul>
     </section>
 
-    <!-- Skills -->
-    <section id="skills" class="py-24 bg-black">
-        <div class="max-w-7xl mx-auto px-6">
-            <h2 class="heading-rock text-3xl md:text-5xl font-bold text-white uppercase mb-16">Skills</h2>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div class="bg-zinc-900 border border-zinc-800 p-6">
-                    <span class="text-amber-500 text-xs font-mono uppercase tracking-widest block mb-1">🎸 Lead</span>
-                    <h3 class="text-xl font-bold text-white mt-2">Front end</h3>
-                    <p class="text-zinc-400 font-light text-sm mt-2 leading-relaxed">HTML, CSS, JavaScript</p>
-                </div>
-                <div class="bg-zinc-900 border border-zinc-800 p-6">
-                    <span class="text-amber-500 text-xs font-mono uppercase tracking-widest block mb-1">🎹 Keys</span>
-                    <h3 class="text-xl font-bold text-white mt-2">Back end</h3>
-                    <p class="text-zinc-400 font-light text-sm mt-2 leading-relaxed">Python, Node.js, PHP</p>
-                </div>
-                <div class="bg-zinc-900 border border-zinc-800 p-6">
-                    <span class="text-amber-500 text-xs font-mono uppercase tracking-widest block mb-1">🥁 Rhythm</span>
-                    <h3 class="text-xl font-bold text-white mt-2">Data</h3>
-                    <p class="text-zinc-400 font-light text-sm mt-2 leading-relaxed">MySQL, SQLite</p>
-                </div>
-                <div class="bg-zinc-900 border border-zinc-800 p-6">
-                    <span class="text-amber-500 text-xs font-mono uppercase tracking-widest block mb-1">🎤 Vocals</span>
-                    <h3 class="text-xl font-bold text-white mt-2">Teamwork</h3>
-                    <p class="text-zinc-400 font-light text-sm mt-2 leading-relaxed">Git, writing, presenting</p>
-                </div>
-            </div>
-        </div>
+    <section id="skills">
+      <div class="inner">
+        <h2>Skills</h2>
+        <dl>
+          <div><dt>Front end</dt><dd>HTML, CSS and JavaScript</dd></div>
+          <div><dt>Back end</dt><dd>PHP, Python and MySQL</dd></div>
+          <div><dt>Design</dt><dd>Wireframes, posters and fan edits</dd></div>
+          <div><dt>Languages</dt><dd>Filipino, English and fluent Taglish</dd></div>
+        </dl>
+      </div>
     </section>
 
-    <!-- Contact -->
-    <section id="contact" class="py-24 bg-zinc-950 border-t border-zinc-900">
-        <div class="max-w-2xl mx-auto px-6 text-center">
-            <h2 class="heading-rock text-3xl md:text-5xl font-bold text-white uppercase">Get in touch</h2>
-            <p class="text-zinc-400 font-light mt-6 mb-8 leading-relaxed">Tell people what they can contact you about.</p>
-            <a href="mailto:you@example.com" class="inline-block bg-amber-500 text-black font-bold uppercase tracking-wider text-sm px-8 py-4 hover:bg-white transition-all">Email me</a>
-        </div>
+    <section id="contact">
+      <h2><button class="para" type="button">Para po!</button></h2>
+      <p>That's how you ask a jeepney to stop. Press it to flag one down, or send me an email about a project or an internship. I won't leave you on seen.</p>
+      <a class="button" href="mailto:you@example.com">Email Jhaz</a>
+      <div class="road">
+        <svg class="side-jeepney" viewBox="0 0 390 164" aria-hidden="true">
+          <path fill="#dfe4e8" stroke="#1b1b1b" stroke-width="5" d="M14 22h262l10 14H14z"/>
+          <path fill="#c9211e" stroke="#1b1b1b" stroke-width="5" d="M18 36h250l22 42h66q14 0 14 14v40H18z"/>
+          <rect x="34" y="40" width="42" height="34" rx="4" fill="#fff" stroke="#1b1b1b" stroke-width="4"/><rect x="84" y="40" width="42" height="34" rx="4" fill="#fff" stroke="#1b1b1b" stroke-width="4"/><rect x="134" y="40" width="42" height="34" rx="4" fill="#fff" stroke="#1b1b1b" stroke-width="4"/><rect x="184" y="40" width="42" height="34" rx="4" fill="#fff" stroke="#1b1b1b" stroke-width="4"/>
+          <path fill="#fff" stroke="#1b1b1b" stroke-width="4" d="M236 40h28l19 34h-47z"/>
+          <path fill="#14409a" d="M21 84h214v30H21z"/><path fill="#ffc21a" d="M44 88l12 11-12 11-12-11z"/><path fill="#fff" d="M44 94l5 5-5 5-5-5z"/><path fill="#ffc21a" d="M76 88l12 11-12 11-12-11z"/><path fill="#fff" d="M76 94l5 5-5 5-5-5z"/><path fill="#ffc21a" d="M108 88l12 11-12 11-12-11z"/><path fill="#fff" d="M108 94l5 5-5 5-5-5z"/><path fill="#ffc21a" d="M140 88l12 11-12 11-12-11z"/><path fill="#fff" d="M140 94l5 5-5 5-5-5z"/><path fill="#ffc21a" d="M172 88l12 11-12 11-12-11z"/><path fill="#fff" d="M172 94l5 5-5 5-5-5z"/><path fill="#ffc21a" d="M204 88l12 11-12 11-12-11z"/><path fill="#fff" d="M204 94l5 5-5 5-5-5z"/>
+          <circle cx="362" cy="100" r="9" fill="#ffc21a" stroke="#1b1b1b" stroke-width="4"/>
+          <path fill="#dfe4e8" stroke="#1b1b1b" stroke-width="5" d="M8 124h374v12H8z"/>
+          <g class="wheel"><circle cx="82" cy="138" r="22" fill="#1b1b1b"/><circle cx="82" cy="138" r="11" fill="#dfe4e8"/><path d="M72 138h20M82 128v20" stroke="#1b1b1b" stroke-width="4"/></g><g class="wheel"><circle cx="312" cy="138" r="22" fill="#1b1b1b"/><circle cx="312" cy="138" r="11" fill="#dfe4e8"/><path d="M302 138h20M312 128v20" stroke="#1b1b1b" stroke-width="4"/></g>
+        </svg>
+      </div>
     </section>
+  </main>
 
-    <!-- Footer -->
-    <footer class="border-t border-zinc-900 bg-black px-6 py-8">
-        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
-            <span class="heading-rock text-sm text-zinc-500 tracking-widest">YOUR NAME</span>
-            <span class="text-xs font-mono text-zinc-600">&copy; 2026 Your Name</span>
-        </div>
-    </footer>
+  <footer>Jhaz Catacutan and the projects above are made up. Replace them with your own.</footer>
 
 </body>
 </html>
